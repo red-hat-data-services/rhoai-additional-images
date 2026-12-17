@@ -22,18 +22,20 @@ additional-images:
 - registry.redhat.io/rhoai/odh-th-torch-cpu-py312-rhel9@sha256:03347e1c305f1951cbab6e742647dee126b664975429498b86b579c43f368647
 
 # Notebooks N-1 images. Addidtional list:
-# 3.5: images
-- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-cpu-py312-rhel9@sha256:4e0c3457dc3d9fd552a367f0d17f838e7021f0b479a0a1f4bfeacb7fda6375e0
-- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-cuda-py312-rhel9@sha256:2bb6a58b9455f1ca48793955a0ab4b9f4429fbbf3b6d99a5eee102f0c29a7bcd
-- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-rocm-py312-rhel9@sha256:f0e01346fd678d592b5d021a82aee96ec83bf29201602dfc544dd5921519c9f9
-- registry.redhat.io/rhoai/odh-workbench-jupyter-datascience-cpu-py312-rhel9@sha256:bc8502bebfc7b07b54960545aa60377a1c67008418c8a5b11dcd4595dae85076
-- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-cuda-py312-rhel9@sha256:32ad6f55c054f32b4345c12597fccbaac8bee2304dd3c051a20464d02892d9e7
-- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-rocm-py312-rhel9@sha256:6a448ea7cb25ad8b29d06931addb7f866b719b47976f39782b2d1e21cfcd1b67
-- registry.redhat.io/rhoai/odh-workbench-jupyter-tensorflow-cuda-py312-rhel9@sha256:ccaa644e04ee7272154f39f266ecc9fee44e8026686dcf828afb98227afad146
-- registry.redhat.io/rhoai/odh-workbench-jupyter-tensorflow-rocm-py312-rhel9@sha256:e3b932219250e7db8a060cd439013b40cce7298bc51433b7bbf8eb293a51b9e0
-- registry.redhat.io/rhoai/odh-workbench-jupyter-trustyai-cpu-py312-rhel9@sha256:949cf48e74f6c54d95627a3cd85832ff85cb469e4943c879a8e03d8ef1d2ee4e
-- registry.redhat.io/rhoai/odh-workbench-codeserver-datascience-cpu-py312-rhel9@sha256:96a22d9697b6b57d639c9801c6d834f48b3a42316b9c508f3a2cd55ed497085c
-- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312-rhel9@sha256:c3135b6ba4e9c6d6475856c18340492ce9e42d03e73401e30389f62a2cba3a15
+# 3.6: images
+- registry.redhat.io/rhoai/odh-workbench-codeserver-datascience-cpu-py312-rhel9:v3.6.0-1796411078@sha256:9b5e9e9c89a2df2d58c699cd7fda4b4a036cab6d898465a516a41a20898b0c66
+- registry.redhat.io/rhoai/odh-workbench-codeserver-minimal-cpu-py312-rhel9:v3.6.0-1796411078@sha256:87d0a8e0ca1349ef3e569a2048ab14c24f3ba9c9eddc0f32fd71b8ff14c03f31
+- registry.redhat.io/rhoai/odh-workbench-jupyter-datascience-cpu-py312-rhel9:v3.6.0-1796411078@sha256:aaeadccb36dcee4d1cd52f9ebf25aba55419ec052fda7e31492fc01b7e76c48f
+- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-cpu-py312-rhel9:v3.6.0-1796411078@sha256:49de42361755a3a4186d947d056a85c79199b4c919346082b2bd5ba31e751e18
+- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-cuda-py312-rhel9:v3.6.0-1796411078@sha256:27115cb5ddd02a9f8a0fa5589e028337d4c8611b5e5f1ca54a6e637c06b53f5e
+- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-rocm-py312-rhel9:v3.6.0-1796411078@sha256:31f6fd2e12997e1662ba6ce764248b7bc6c1106d7bfce6c25445ef54c9c1e4b4
+- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-cuda-py312-rhel9:v3.6.0-1796411078@sha256:b8a2bb80b1fa6b0c26b38d4a8ee4ce4abbdcd145d90753fdcdf9073c0403b61a
+- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312-rhel9:v3.6.0-1796411078@sha256:2d0837a54500d0b27affc7709541893d22f326b5fed476ab611bfc8233ba6d2b
+- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-rocm-py312-rhel9:v3.6.0-1796411078@sha256:29d947c7239ea603c7f3cbc85c3997ac5a6c65f0dcc7df204f82fbac6aae7c9c
+- registry.redhat.io/rhoai/odh-workbench-jupyter-tensorflow-cuda-py312-rhel9:v3.6.0-1796411078@sha256:a91a0ca1cca70f8a1f6a8c1019c459628737b516eff6343e5d33e58e889e7fee
+- registry.redhat.io/rhoai/odh-workbench-jupyter-tensorflow-rocm-py312-rhel9:v3.6.0-1796411078@sha256:8052df9be01a4532d3cf9a0a885d38f7ff4d9780482b63f5c45bbf8bb33f7f17
+- registry.redhat.io/rhoai/odh-workbench-jupyter-trustyai-cpu-py312-rhel9:v3.6.0-1796411078@sha256:926ddab9d9f4cc5e5a301682cbcf8dfac48be8bd9fff9fd55947e373b52373b7
+- registry.redhat.io/rhoai/odh-workbench-jupyter-universal-cpu-py312-rhel9:v3.6.0-1796411078@sha256:ec17acde0c9f50708242b6dfad263dd89583bfdae489d208b9bcf06fb047de51
 
 # Notebooks N-x images. Deprecated list:
 # 2025-2: images
@@ -71,3 +73,15 @@ additional-images:
 - registry.redhat.io/rhoai/odh-workbench-jupyter-trustyai-cpu-py312-rhel9@sha256:cada04c9bd1c8ad4e167dfbbde3b3b955b6a6d322726602c8b109a986d62ac73
 - registry.redhat.io/rhoai/odh-workbench-codeserver-datascience-cpu-py312-rhel9@sha256:05bf03b4b7858cfd60f46f8b58206bba20d95b5b16e99443417fef7425b1bb04
 - registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312-rhel9@sha256:3fe23bc6e7689dc4d825a1d44f05d226009caebcf9602ec1ec7529f855af067b
+# 3.5: images
+- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-cpu-py312-rhel9@sha256:4e0c3457dc3d9fd552a367f0d17f838e7021f0b479a0a1f4bfeacb7fda6375e0
+- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-cuda-py312-rhel9@sha256:2bb6a58b9455f1ca48793955a0ab4b9f4429fbbf3b6d99a5eee102f0c29a7bcd
+- registry.redhat.io/rhoai/odh-workbench-jupyter-minimal-rocm-py312-rhel9@sha256:f0e01346fd678d592b5d021a82aee96ec83bf29201602dfc544dd5921519c9f9
+- registry.redhat.io/rhoai/odh-workbench-jupyter-datascience-cpu-py312-rhel9@sha256:bc8502bebfc7b07b54960545aa60377a1c67008418c8a5b11dcd4595dae85076
+- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-cuda-py312-rhel9@sha256:32ad6f55c054f32b4345c12597fccbaac8bee2304dd3c051a20464d02892d9e7
+- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-rocm-py312-rhel9@sha256:6a448ea7cb25ad8b29d06931addb7f866b719b47976f39782b2d1e21cfcd1b67
+- registry.redhat.io/rhoai/odh-workbench-jupyter-tensorflow-cuda-py312-rhel9@sha256:ccaa644e04ee7272154f39f266ecc9fee44e8026686dcf828afb98227afad146
+- registry.redhat.io/rhoai/odh-workbench-jupyter-tensorflow-rocm-py312-rhel9@sha256:e3b932219250e7db8a060cd439013b40cce7298bc51433b7bbf8eb293a51b9e0
+- registry.redhat.io/rhoai/odh-workbench-jupyter-trustyai-cpu-py312-rhel9@sha256:949cf48e74f6c54d95627a3cd85832ff85cb469e4943c879a8e03d8ef1d2ee4e
+- registry.redhat.io/rhoai/odh-workbench-codeserver-datascience-cpu-py312-rhel9@sha256:96a22d9697b6b57d639c9801c6d834f48b3a42316b9c508f3a2cd55ed497085c
+- registry.redhat.io/rhoai/odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312-rhel9@sha256:c3135b6ba4e9c6d6475856c18340492ce9e42d03e73401e30389f62a2cba3a15
